@@ -1,6 +1,6 @@
 #include "global_uinput.hpp"
 
-#include <cstring>
+#include <string.h>
 
 #include <sys/ioctl.h>
 #include <linux/input.h>

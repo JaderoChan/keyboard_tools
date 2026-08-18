@@ -1,7 +1,7 @@
 #include <keyboard_tools/key_utility.hpp>
 
-#include <cctype>   // isspace, isalnum, toupper
-#include <cstddef>  // size_t
+#include <ctype.h>  // isspace, isalnum, toupper
+#include <stddef.h> // size_t
 
 namespace kbt
 {

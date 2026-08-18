@@ -1,8 +1,8 @@
 #ifndef KEYBOARD_TOOLS_TYPES_HPP
 #define KEYBOARD_TOOLS_TYPES_HPP
 
-#include <cstdint>  // uint8_t, int32_t
-#include <cstddef>
+#include <stdint.h> // uint8_t, int32_t
+#include <stddef.h>
 
 namespace kbt
 {

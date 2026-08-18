@@ -1,7 +1,7 @@
 #ifndef KEYBOARD_TOOLS_KEY_UTILITY_HPP
 #define KEYBOARD_TOOLS_KEY_UTILITY_HPP
 
-#include <cstdint>  // int32_t
+#include <stdint.h> // int32_t
 #include <string>
 
 #include "defines.hpp"

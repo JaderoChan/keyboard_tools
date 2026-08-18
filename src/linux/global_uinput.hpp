@@ -1,7 +1,7 @@
 #ifndef KEYBOARD_TOOLS_GLOBAL_UINPUT_HPP
 #define KEYBOARD_TOOLS_GLOBAL_UINPUT_HPP
 
-#include <cstdint>
+#include <stdint.h>
 
 #include "kbd_uinput.hpp"
 

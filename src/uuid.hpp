@@ -1,7 +1,7 @@
 #ifndef KEYBOARD_TOOLS_UUID_HPP
 #define KEYBOARD_TOOLS_UUID_HPP
 
-#include <cstdint>
+#include <stdint.h>
 
 namespace kbt
 {

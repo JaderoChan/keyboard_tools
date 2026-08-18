@@ -1,6 +1,6 @@
 #include "kbd_uinput.hpp"
 
-#include <cstring>
+#include <string.h>
 #include <array>
 
 #include <fcntl.h>
