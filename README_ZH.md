@@ -1,6 +1,6 @@
 # Keyboard Tools
 
-[ [English](README_EN.md) | 简体中文 ]
+[ [English](README.md) | 简体中文 ]
 
 C++多平台的键盘事件监听和发送库，起初来自 [Global Hotkey](https://github.com/JaderoChan/global_hotkey) 库中的 `KeyboardHook` 模块。
 
