@@ -1,6 +1,6 @@
 # Keyboard Tools
 
-[ English | [简体中文](doc/README_ZH.md) ]
+[ English | [简体中文](README_ZH.md) ]
 
 A cross-platform keyboard event listening and sending library written in C++. Originally derived from the `KeyboardHook` module in the [Global Hotkey](https://github.com/JaderoChan/global_hotkey) library.
 
